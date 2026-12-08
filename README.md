@@ -1,10 +1,10 @@
-<p align="center"><img src="https://bkservicoss.com.br/assets/logo_bk_completo.png" alt="BK Serviços &amp; Sistemas" width="300"></p>
+<p align="center"><img src="assets/logo-wfast.png" alt="wFAST" width="360"></p>
 
 <p align="center"><strong>wFAST: site de apresentação do bot de respostas automatizadas e rápidas para o WhatsApp.</strong><br>
 HTML, CSS e JavaScript puros · GitHub Pages</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-em%20prepara%C3%A7%C3%A3o-E47800" alt="status">
+  <img src="https://img.shields.io/badge/status-em%20prepara%C3%A7%C3%A3o-25D366" alt="status">
   <img src="https://img.shields.io/badge/GitHub-Pages-1A1A1A" alt="GitHub Pages">
   <img src="https://img.shields.io/badge/uso-privado-5E5850" alt="uso privado">
 </p>
@@ -38,6 +38,7 @@ HTML, CSS e JavaScript puros · GitHub Pages</p>
 | Parte | Estado |
 |---|---|
 | Repositório, README e CLAUDE.md | Prontos |
+| Arte (logos, ícones e prévia 1200 × 630 em `assets/`) | Pronta, nas cores do WhatsApp (verde `#25D366`, petróleo `#128C7E`, escuro `#075E54`) |
 | Página inicial | A fazer |
 | Prévia do link para o WhatsApp | A fazer, junto com a página |
 
@@ -62,8 +63,7 @@ Quando a página existir: **bkservicoss/wfast → Settings → Pages → Build a
 ## 6. Pendências
 
 - [ ] Página inicial no padrão dos sites da BK
-- [ ] Logo e cores do wFAST
-- [ ] Imagem de prévia 1200 × 630 e rotina Prévia do WhatsApp
+- [ ] Rotina Prévia do WhatsApp (a imagem `assets/og-wfast.jpg` já existe)
 - [ ] Incluir o módulo `wfast` em `SITES` de `equipe/telas/comunicacao.js` e a linha em `equipe.divulgacao`
 - [ ] Ligar o GitHub Pages
 

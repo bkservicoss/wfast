@@ -15,5 +15,6 @@ Site de apresentação do **wFAST**, o bot de respostas automatizadas e rápidas
 - Não inventar depoimentos, clientes nem números. Falar da API oficial do WhatsApp só como ela é (sem prometer "sem custo da Meta").
 - Repositório público: nunca guardar segredos, tokens ou senhas.
 - Imagens e mockups só quando o dono pedir (a imagem de prévia 1200 × 630 é a exceção, faz parte do padrão).
+- **Identidade visual:** logo na construção do dFAST, nas cores do WhatsApp: verde `#25D366`, petróleo `#128C7E`, escuro `#075E54`, balão claro `#DCF8C6`, fundo noite `#0B141A`. Arte em `assets/` (logos verde, branco e escuro, ícones, `og-wfast.jpg`); o gerador fica em `ferramentas/arte.py` do `wfast-app`.
 - Testar em 390 px de largura e com `prefers-reduced-motion`. Sem Google Fonts: fontes locais em `assets/fontes/`.
 - Toda mudança entra no README no mesmo trabalho.
