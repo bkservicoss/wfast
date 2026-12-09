@@ -43,7 +43,8 @@ HTML, CSS e JavaScript puros · GitHub Pages</p>
 | Arte (logos, ícones e prévia 1200 × 630 em `assets/`) | Pronta, nas cores do WhatsApp (verde `#25D366`, petróleo `#128C7E`, escuro `#075E54`) |
 | Página inicial (`index.html`) | Pronta, avisando em todas as partes que o bot está **em desenvolvimento** |
 | Prévia do link (tags `og:`/`twitter:` e `assets/og-wfast.jpg`) | Pronta |
-| Rotina Prévia do WhatsApp (módulo `wfast`) | Pronta; lê a Área da Equipe quando a migração `012_divulgacao_wfast.sql` do `bkservicoss.github.io` for aplicada |
+| Rotina Prévia do WhatsApp (módulo `wfast`) | Pronta; lê a Área da Equipe (*Comunicação → Link de divulgação → wFAST*, migração `012` aplicada em 09/12/2026) |
+| Link no site da BK | Cartão do wFAST em Sistemas, com "Conhecer o site" |
 | Celular (390 px), menu e `prefers-reduced-motion` | Conferidos |
 
 ## 3. Seções da página
@@ -98,7 +99,6 @@ wfast/
 
 ## 8. Pendências
 
-- [ ] Aplicar a migração `012_divulgacao_wfast.sql` do `bkservicoss.github.io` (libera a edição da prévia na Área da Equipe)
 - [ ] Ligar o GitHub Pages
 
 <p align="center"><sub>Projeto privado · BK Serviços &amp; Sistemas</sub></p>
