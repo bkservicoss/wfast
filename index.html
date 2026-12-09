@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>wFAST · Respostas rápidas no WhatsApp (em desenvolvimento)</title>
+  <meta name="description" content="O wFAST é o bot de respostas automáticas para WhatsApp da BK Serviços & Sistemas, pela API oficial da Meta. Está em desenvolvimento: fale com a equipe para acompanhar.">
+  <meta name="theme-color" content="#0B141A">
+  <link rel="canonical" href="https://bkservicoss.com.br/wfast/">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icone-180.png">
+
+  <!-- Prévia do link (WhatsApp e redes). A rotina "Prévia do WhatsApp" atualiza estas tags a partir da Área da Equipe. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="wFAST">
+  <meta property="og:url" content="https://bkservicoss.com.br/wfast/">
+  <meta property="og:title" content="wFAST · Respostas rápidas no WhatsApp (em desenvolvimento)">
+  <meta property="og:description" content="Bot de atendimento automático para WhatsApp, pela API oficial da Meta. Em desenvolvimento pela BK Serviços & Sistemas.">
+  <meta property="og:image" content="https://bkservicoss.com.br/wfast/assets/og-wfast.jpg">
+  <meta property="og:image:secure_url" content="https://bkservicoss.com.br/wfast/assets/og-wfast.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo do wFAST com a frase: Atendimento automático no seu WhatsApp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="wFAST · Respostas rápidas no WhatsApp (em desenvolvimento)">
+  <meta name="twitter:description" content="Bot de atendimento automático para WhatsApp, pela API oficial da Meta. Em desenvolvimento pela BK Serviços & Sistemas.">
+  <meta name="twitter:image" content="https://bkservicoss.com.br/wfast/assets/og-wfast.jpg">
+
+  <link rel="preload" href="assets/fontes/outfit-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="aviso-dev" role="note">
+  <span class="ponto" aria-hidden="true"></span>
+  <p><strong>Em desenvolvimento.</strong> O wFAST ainda não está disponível para contratação. <span class="so-pc">Esta página mostra como ele vai funcionar.</span></p>
+  <a href="#etapas">Ver etapas</a>
+</div>
+
+<header class="topo" id="topo">
+  <div class="topo-dentro">
+    <a class="marca" href="#" aria-label="wFAST, início"><img src="assets/logo-wfast-branco.png" alt="wFAST" width="150" height="36"></a>
+    <nav class="menu" id="menu" aria-label="Menu principal">
+      <a href="#como-funciona">Como vai funcionar</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#etapas">Etapas</a>
+      <a href="#perguntas">Perguntas</a>
+      <a class="menu-bk" href="https://bkservicoss.com.br/" target="_blank" rel="noopener">BK Serviços ↗</a>
+      <a class="botao botao-pequeno menu-cta" href="#" data-zap>Quero ser avisado</a>
+    </nav>
+    <button class="hamburguer" id="abrir-menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- ============ HERÓI ============ -->
+  <section class="heroi">
+    <div class="heroi-fundo" aria-hidden="true"></div>
+    <div class="largura heroi-grade">
+      <div class="heroi-texto">
+        <a class="selo-dev" href="#etapas"><span>Em desenvolvimento</span> Testes no WhatsApp da própria BK →</a>
+        <h1>Respostas rápidas no seu WhatsApp, <em>a qualquer hora.</em></h1>
+        <p class="heroi-sub">O wFAST vai responder seus clientes na hora: menu de opções, respostas por palavra-chave, aviso fora do horário e respostas com IA a partir das informações do seu negócio. Quando o assunto pedir uma pessoa, ele chama a sua equipe.</p>
+        <div class="acoes">
+          <a class="botao" href="#" data-zap>Quero ser avisado</a>
+          <a class="botao botao-contorno" href="#como-funciona">Ver como vai funcionar</a>
+        </div>
+        <p class="heroi-nota">Pela <strong>API oficial do WhatsApp</strong>, da Meta. Ainda não está à venda.</p>
+      </div>
+
+      <!-- ilustração de uma conversa (não é a tela do aplicativo do WhatsApp) -->
+      <div class="celular" role="img" aria-label="Ilustração de uma conversa: o cliente diz oi, o wFAST mostra o menu, responde o horário e chama a equipe quando o cliente pede um atendente.">
+        <div class="celular-topo">
+          <span class="cel-avatar">wF</span>
+          <div><p class="cel-nome">Padaria Exemplo</p><p class="cel-sub">atendimento automático</p></div>
+          <span class="cel-tag">exemplo</span>
+        </div>
+        <ol class="conversa" id="conversa" aria-hidden="true">
+          <li class="bal cli">Oi, boa tarde!</li>
+          <li class="bal bot">Olá! Bem-vindo à Padaria Exemplo.<br><br>Responda com o número:<br><b>1</b> · Horários<br><b>2</b> · Encomendas<br><b>3</b> · Falar com a equipe</li>
+          <li class="bal cli">1</li>
+          <li class="bal bot">Abrimos de segunda a sábado, das 6h às 20h.</li>
+          <li class="bal cli">vocês fazem bolo de pote?</li>
+          <li class="bal bot ia">Fazemos sim: chocolate, ninho e maracujá, com retirada no balcão. <span class="tag-ia">IA</span></li>
+          <li class="bal cli">quero falar com um atendente</li>
+          <li class="bal bot">Certo! Vamos chamar alguém da equipe para continuar com você.</li>
+          <li class="sistema">Conversa passada para a equipe</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMO FUNCIONA ============ -->
+  <section class="secao" id="como-funciona">
+    <div class="largura">
+      <p class="chapeu">Como vai funcionar</p>
+      <h2>Três passos, e o atendimento não para</h2>
+      <ol class="passos">
+        <li class="cartao surgir">
+          <span class="passo-n">1</span>
+          <h3>A gente monta as respostas</h3>
+          <p>Nossa equipe cadastra com você o menu, as palavras-chave, o horário de atendimento e as informações do negócio que a IA pode usar.</p>
+        </li>
+        <li class="cartao surgir">
+          <span class="passo-n">2</span>
+          <h3>O wFAST responde na hora</h3>
+          <p>Cliente mandou “oi”, recebe as boas-vindas e o menu. Mandou “2” ou “qual o endereço?”, recebe a resposta certa. Fora do horário, recebe o aviso.</p>
+        </li>
+        <li class="cartao surgir">
+          <span class="passo-n">3</span>
+          <h3>A sua equipe assume quando precisa</h3>
+          <p>Pediu um atendente ou a IA não sabe a resposta? A conversa vai para a equipe, que responde pelo mesmo número. Enquanto isso, o bot fica quieto.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ RECURSOS ============ -->
+  <section class="secao secao-escura" id="recursos">
+    <div class="largura">
+      <p class="chapeu">Recursos previstos</p>
+      <h2>O que vai vir em cada bot</h2>
+      <p class="intro">Estes recursos já existem na versão em testes. Eles ainda podem mudar até o lançamento.</p>
+      <div class="modulos">
+        <div class="cartao modulo surgir"><span class="mod-ic">🔢</span><h3>Menu numerado</h3><p>Boas-vindas e opções por número, montadas para o seu negócio.</p></div>
+        <div class="cartao modulo surgir"><span class="mod-ic">🔑</span><h3>Palavras-chave</h3><p>“endereço”, “horário”, “cardápio”: com ou sem acento, ele entende.</p></div>
+        <div class="cartao modulo surgir"><span class="mod-ic">🕘</span><h3>Horário de atendimento</h3><p>Fora do horário, o cliente recebe o aviso e a mensagem fica guardada.</p></div>
+        <div class="cartao modulo surgir"><span class="mod-ic">✨</span><h3>Respostas com IA</h3><p>Usa só as informações do seu negócio e não inventa preço nem prazo.</p></div>
+        <div class="cartao modulo surgir"><span class="mod-ic">🙋</span><h3>Passa para a equipe</h3><p>Pedido de atendente, reclamação ou dúvida sem resposta vão para uma pessoa.</p></div>
+        <div class="cartao modulo surgir"><span class="mod-ic">💬</span><h3>Painel de conversas</h3><p>A equipe vê o histórico, responde pelo número do bot e devolve ao automático.</p></div>
+        <div class="cartao modulo surgir"><span class="mod-ic">✅</span><h3>API oficial da Meta</h3><p>Sem QR Code e sem programas não oficiais que colocam o número em risco.</p></div>
+        <div class="cartao modulo surgir"><span class="mod-ic">🔒</span><h3>Dados protegidos</h3><p>Token da Meta guardado só no servidor. A IA nunca pede senha, cartão ou documento.</p></div>
+        <div class="cartao modulo surgir"><span class="mod-ic">🛠️</span><h3>Montado pela BK</h3><p>Nossa equipe configura, acompanha e ajusta as respostas com você.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ETAPAS ============ -->
+  <section class="secao" id="etapas">
+    <div class="largura estreita">
+      <p class="chapeu">Etapas do desenvolvimento</p>
+      <h2>Onde o wFAST está agora</h2>
+      <p class="intro">A gente prefere mostrar o caminho com sinceridade. Ainda não há data de lançamento.</p>
+      <ol class="etapas">
+        <li class="etapa feito surgir">
+          <span class="etapa-marca" aria-hidden="true">✓</span>
+          <div><h3>Motor de respostas e painel da equipe</h3><p>Menu, palavras-chave, horário, IA, passagem para atendente e o painel de conversas na Área da Equipe da BK.</p><span class="etapa-estado">Concluído</span></div>
+        </li>
+        <li class="etapa agora surgir">
+          <span class="etapa-marca" aria-hidden="true"></span>
+          <div><h3>Testes no WhatsApp da própria BK</h3><p>Conexão com a API oficial da Meta e ajustes com conversas reais, antes de qualquer cliente.</p><span class="etapa-estado">Em andamento</span></div>
+        </li>
+        <li class="etapa surgir">
+          <span class="etapa-marca" aria-hidden="true"></span>
+          <div><h3>Primeiros clientes</h3><p>Grupo pequeno de negócios acompanhados de perto pela nossa equipe.</p><span class="etapa-estado">Próxima etapa</span></div>
+        </li>
+        <li class="etapa surgir">
+          <span class="etapa-marca" aria-hidden="true"></span>
+          <div><h3>Lançamento</h3><p>Contratação aberta, sob orçamento, para empresas e pequenos comércios.</p><span class="etapa-estado">Depois</span></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ QUEM FAZ ============ -->
+  <section class="secao secao-escura">
+    <div class="largura quem">
+      <div class="quem-texto surgir">
+        <p class="chapeu">Quem faz</p>
+        <h2>Desenvolvido pela equipe da BK</h2>
+        <p>O wFAST é desenvolvido e mantido pela <b>BK Serviços & Sistemas</b>, a mesma equipe do dFAST, que monta servidores do Discord. A gente cuida do bot, da conexão com a Meta e das respostas, do cadastro ao acompanhamento.</p>
+        <a class="botao botao-contorno" href="https://bkservicoss.com.br/" target="_blank" rel="noopener">Conhecer a BK Serviços ↗</a>
+      </div>
+      <div class="quem-cartao surgir">
+        <img src="assets/icone-512.png" alt="" width="96" height="96">
+        <p class="quem-nome">wFAST</p>
+        <p class="quem-sub">Em desenvolvimento<br>Uma solução BK Serviços & Sistemas</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PERGUNTAS ============ -->
+  <section class="secao" id="perguntas">
+    <div class="largura estreita">
+      <p class="chapeu">Perguntas frequentes</p>
+      <h2>Dúvidas comuns</h2>
+      <div class="faq">
+        <details>
+          <summary>Já dá para contratar o wFAST?</summary>
+          <p>Ainda não. O wFAST está em testes no WhatsApp da própria BK. Fale com a nossa equipe para ser avisado quando abrirmos para os primeiros clientes.</p>
+        </details>
+        <details>
+          <summary>Quando ele fica pronto?</summary>
+          <p>Ainda não há data. A gente só abre para clientes depois que os testes com conversas reais estiverem redondos.</p>
+        </details>
+        <details>
+          <summary>Por que usar a API oficial do WhatsApp?</summary>
+          <p>Porque é o caminho aprovado pela Meta. Programas que conectam pelo QR Code não são oficiais e podem levar ao bloqueio do número, o que seria grave para o seu atendimento.</p>
+        </details>
+        <details>
+          <summary>A IA pode responder errado?</summary>
+          <p>Ela recebe a ordem de usar só as informações que você aprovou, sem inventar preços, prazos ou promoções. Quando não sabe a resposta, passa a conversa para a sua equipe.</p>
+        </details>
+        <details>
+          <summary>Tem custo da Meta?</summary>
+          <p>Sim. A Meta cobra pelas mensagens enviadas pela API oficial, conforme a tabela dela. Esse custo entra no orçamento de cada cliente.</p>
+        </details>
+        <details>
+          <summary>Quanto vai custar?</summary>
+          <p>Cada negócio é diferente, então o valor será sob orçamento. Conte para a gente como é o seu atendimento.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CHAMADA FINAL ============ -->
+  <section class="chamada">
+    <div class="largura chamada-dentro">
+      <h2>Quer saber quando o wFAST ficar pronto?</h2>
+      <p>Fale com a nossa equipe no WhatsApp. A gente avisa quando abrir para os primeiros clientes.</p>
+      <a class="botao botao-branco" href="#" data-zap>Quero ser avisado</a>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="largura rodape-grade">
+    <div class="rodape-marca">
+      <img src="assets/logo-wfast-branco.png" alt="wFAST" width="140" height="34" loading="lazy">
+      <p>Respostas rápidas no WhatsApp. Em desenvolvimento.</p>
+    </div>
+    <div>
+      <p class="rodape-titulo">Produto</p>
+      <a href="#como-funciona">Como vai funcionar</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#etapas">Etapas</a>
+    </div>
+    <div>
+      <p class="rodape-titulo">Ajuda</p>
+      <a href="#perguntas">Perguntas frequentes</a>
+      <a href="#" data-zap>WhatsApp</a>
+      <a href="mailto:bkservicoss@gmail.com">bkservicoss@gmail.com</a>
+    </div>
+    <div>
+      <p class="rodape-titulo">Empresa</p>
+      <a href="https://bkservicoss.com.br/" target="_blank" rel="noopener">BK Serviços ↗</a>
+      <a href="https://bkservicoss.com.br/dfast/" target="_blank" rel="noopener">dFAST ↗</a>
+    </div>
+  </div>
+  <div class="largura rodape-fim">
+    <p>© <span id="ano">2026</span> BK Serviços & Sistemas · Serviços, Sistemas e Soluções Tecnológicas</p>
+    <p>WhatsApp é marca da Meta Platforms, Inc.; o wFAST não é afiliado à Meta. Produto em desenvolvimento: recursos e etapas podem mudar.</p>
+  </div>
+</footer>
+</body>
+</html>
